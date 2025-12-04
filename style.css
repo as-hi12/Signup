@@ -1,0 +1,56 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            background-color: #3b5998; /* Facebook blue */
+        }
+
+        .container {
+            width: 400px;
+            background: #ffffff;
+            margin: 80px auto;
+            padding: 25px;
+            border-radius: 3px;
+            text-align: left;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #1c1e21;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 3px;
+            border: 1px solid #ccc;
+            border-radius: 2px;
+            font-size: 14px;
+        }
+
+        .small-select {
+            width: 32%;
+            display: inline-block;
+        }
+
+        .signup-btn {
+            background-color: #5cb85c;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 3px;
+            margin-top: 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .signup-btn:hover {
+            background-color: #4cae4c;
+        }
